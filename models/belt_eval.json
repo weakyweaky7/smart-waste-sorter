@@ -1,0 +1,201 @@
+{
+  "labels": [
+    "Background",
+    "Metal",
+    "Paper",
+    "Plastic"
+  ],
+  "belt_items": {
+    "Background/empty": 6,
+    "Background/empty_blackbins": 25,
+    "Background/empty_logs": 1,
+    "Background/empty_moved": 30,
+    "Background/saved_references": 2,
+    "Background/site_photos": 9,
+    "Metal/battery_near": 14,
+    "Metal/metal_1": 12,
+    "Metal/metal_2": 12,
+    "Metal/metal_3": 9,
+    "Metal/metal_blackbins": 8,
+    "Metal/site_photos": 8,
+    "Paper/paper_1": 12,
+    "Paper/paper_2": 12,
+    "Paper/paper_3": 11,
+    "Paper/paper_blackbins": 8,
+    "Paper/paper_near": 14,
+    "Paper/site_bins": 6,
+    "Paper/site_photos": 2,
+    "Plastic/bottle_big": 6,
+    "Plastic/bottle_logs": 3,
+    "Plastic/plastic_1": 12,
+    "Plastic/plastic_blackbins": 6,
+    "Plastic/plastic_near": 8,
+    "Plastic/site_bins": 1
+  },
+  "belt_holdout": {
+    "accuracy": 0.9459459459459459,
+    "n": 37,
+    "matrix": [
+      [
+        12,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5
+      ]
+    ],
+    "wrong": [
+      {
+        "file": "data/belt/Background/empty_moved/20261210_184925_076444.png",
+        "true": "Background",
+        "pred": "Metal",
+        "conf": 0.53
+      },
+      {
+        "file": "data/belt/Metal/site_photos/20261210_202423_168685_cam.png",
+        "true": "Metal",
+        "pred": "Paper",
+        "conf": 0.504
+      }
+    ]
+  },
+  "public_val": {
+    "accuracy": 0.9222797927461139,
+    "n": 193,
+    "matrix": [
+      [
+        12,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        57,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        54,
+        4
+      ],
+      [
+        0,
+        4,
+        1,
+        55
+      ]
+    ],
+    "wrong": [
+      {
+        "file": "data/split/val/Background/public_0004.jpg",
+        "true": "Background",
+        "pred": "Paper",
+        "conf": 0.619
+      },
+      {
+        "file": "data/split/val/Metal/public_0036.jpg",
+        "true": "Metal",
+        "pred": "Plastic",
+        "conf": 0.967
+      },
+      {
+        "file": "data/split/val/Metal/public_0003.jpg",
+        "true": "Metal",
+        "pred": "Plastic",
+        "conf": 0.74
+      },
+      {
+        "file": "data/split/val/Metal/public_0027.jpg",
+        "true": "Metal",
+        "pred": "Paper",
+        "conf": 0.402
+      },
+      {
+        "file": "data/split/val/Paper/public_0079.jpg",
+        "true": "Paper",
+        "pred": "Plastic",
+        "conf": 0.736
+      },
+      {
+        "file": "data/split/val/Paper/public_0067.jpg",
+        "true": "Paper",
+        "pred": "Background",
+        "conf": 0.892
+      },
+      {
+        "file": "data/split/val/Paper/public_0011.jpg",
+        "true": "Paper",
+        "pred": "Plastic",
+        "conf": 0.941
+      },
+      {
+        "file": "data/split/val/Paper/public_0073.jpg",
+        "true": "Paper",
+        "pred": "Metal",
+        "conf": 0.629
+      },
+      {
+        "file": "data/split/val/Paper/public_0001.jpg",
+        "true": "Paper",
+        "pred": "Plastic",
+        "conf": 0.969
+      },
+      {
+        "file": "data/split/val/Paper/public_0062.jpg",
+        "true": "Paper",
+        "pred": "Plastic",
+        "conf": 0.577
+      },
+      {
+        "file": "data/split/val/Plastic/public_0038.jpg",
+        "true": "Plastic",
+        "pred": "Metal",
+        "conf": 0.516
+      },
+      {
+        "file": "data/split/val/Plastic/public_0019.jpg",
+        "true": "Plastic",
+        "pred": "Metal",
+        "conf": 0.983
+      },
+      {
+        "file": "data/split/val/Plastic/public_0001.jpg",
+        "true": "Plastic",
+        "pred": "Metal",
+        "conf": 0.998
+      },
+      {
+        "file": "data/split/val/Plastic/public_0083.jpg",
+        "true": "Plastic",
+        "pred": "Metal",
+        "conf": 0.903
+      },
+      {
+        "file": "data/split/val/Plastic/public_0063.jpg",
+        "true": "Plastic",
+        "pred": "Paper",
+        "conf": 0.641
+      }
+    ]
+  }
+}

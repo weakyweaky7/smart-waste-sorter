@@ -1,0 +1,25 @@
+# Окружение и кэш
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+
+# Личные данные Wi-Fi для прошивки (образец: sketch_dec5a/secrets.example.h)
+secrets.h
+
+# Сборки Arduino и черновики
+sketch_dec5a/build/
+archive/
+sketch_oct23a_copy_*/
+
+# Фото, логи и датасеты: большие и личные
+data/
+logs/
+
+# Из моделей в репозитории только итоговая
+models/*
+!models/trash_belt.keras
+!models/labels.json
+!models/belt_eval.json
+!models/eval_results.json

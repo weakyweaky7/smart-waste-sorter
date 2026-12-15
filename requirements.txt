@@ -1,0 +1,13 @@
+# Python 3.11. Установка: pip install -r requirements.txt
+# На Mac с Apple Silicon дополнительно (ускорение на GPU): pip install tensorflow-metal==1.2.0
+tensorflow==2.16.2
+numpy==1.26.4
+pandas==2.2.2
+pillow
+opencv-python==4.11.0.86
+matplotlib
+scikit-learn
+streamlit==1.67.0
+pyarrow==19.0.1
+pyserial==3.5
+segno==1.6.6
